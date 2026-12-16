@@ -1,5 +1,3 @@
-### Credit Risk prediciton using Machine Learning 
-
 # CRPuML — Credit Risk Prediction Using Machine Learning
 
 An end-to-end machine learning pipeline for credit default classification, focusing on domain-driven feature engineering, missing-value preservation, and asymmetric cost-sensitive probability threshold optimization.
@@ -77,16 +75,24 @@ To capture repayment capacity and borrower lifecycle stability beyond raw loan a
 
 ## Modeling & Evaluation
 
-* **Algorithms Evaluated:[IN progress]** `[e.g., Logistic Regression, Random Forest, XGBoost, LightGBM — update with your trained models]`
+<!--* **Algorithms Evaluated:[IN progress]** `[e.g., Logistic Regression, Random Forest, XGBoost, LightGBM — update with your trained models]`
 * **Validation Strategy:** `[e.g., Stratified K-Fold Cross-Validation with Train/Test Split]`
-* **Primary Metrics:** ROC-AUC, Precision-Recall AUC (PR-AUC), Bad Class Recall (Sensitivity), and Confusion Matrix Cost Analysis.
+* **Primary Metrics:** ROC-AUC, Precision-Recall AUC (PR-AUC), Bad Class Recall (Sensitivity), and Confusion Matrix Cost Analysis.-->
 
-| Model | ROC-AUC | Bad Recall (Default = 0.50) | Bad Recall (Tuned Cutoff) | Good Approval Rate |
-| :--- | :---: | :---: | :---: | :---: |
-| `[Model 1, e.g., Logistic Regression]` | `[0.XX]` | `[XX%]` | `[XX%]` | `[XX%]` |
-| `[Model 2, e.g., Random Forest]` | `[0.XX]` | `[XX%]` | `[XX%]` | `[XX%]` |
-| `[Best Model, e.g., XGBoost]` | `[0.XX]` | `[XX%]` | `[XX%]` | `[103 / 140 (73.6%)]` |
+### XGBoost Evaluation & Performance (Cutoff = 0.35)
 
+Evaluated on a stratified holdout test set of **200 applicants** (`140 Good`, `60 Bad`) using **XGBoost** at a tuned decision threshold of **0.35**:
+
+### Classification Report
+```text
+              precision    recall  f1-score   support
+
+    Good (0)       0.85      0.74      0.79       140
+     Bad (1)       0.53      0.70      0.60        60
+
+    accuracy                           0.72       200
+   macro avg       0.69      0.72      0.70       200
+weighted avg       0.76      0.72      0.73       200
 ---
 
 ## Decision Threshold Optimization
