@@ -1,6 +1,6 @@
 # CRPuML — Credit Risk Prediction Using Machine Learning
 
-![ROC-AUC curve](image.png)
+![ROC-AUC curve](assets/roc_auc_curve.png)
 
 An end-to-end machine learning pipeline for credit default classification, focusing on domain-driven feature engineering, missing-value preservation, and asymmetric cost-sensitive probability threshold optimization.
 
